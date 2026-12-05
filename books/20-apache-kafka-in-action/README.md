@@ -12,7 +12,7 @@ Anatoly Zelenin و Alexander Kropp · Manning، ۲۰۲۵، شابک چاپی 978
 
 پیوست A دربارهٔ ساخت محیط آزمون و پیوست B دربارهٔ راه‌اندازی پایش است. برای اجرای محلی در این مسیر از [کارگاه Kafka](../../lab/README.md) استفاده کن.
 
-برای هر یک از ۱۸ فصل، بخش «راهنمای خواندن فصل» بر اساس آغاز و ریزفهرست عمومی Manning نوشته شده است. [پیش‌نمایش ناشر در Google Books](https://books.google.com/books?id=dVVgEQAAQBAJ&printsec=frontcover)
+فصل‌های ۱ تا ۱۰ و قسمت‌هایی از فصل ۱۱ با متن چاپی نیز تطبیق داده شده‌اند. در این درس‌ها یک بخش مشخص و شمارهٔ صفحه برای مراجعه آمده است. در فصل‌های ۱۲ تا ۱۸ مبنای راهنما همچنان معرفی و ریزفهرست عمومی Manning است. [پیش‌نمایش ناشر در Google Books](https://books.google.com/books?id=dVVgEQAAQBAJ&printsec=frontcover)
 
 ## فصل‌ها
 
