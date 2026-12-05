@@ -8,7 +8,7 @@ Martin Kleppmann · O’Reilly، ۲۰۱۶، نسخهٔ پنج‌فصلی منت�
 
 از مسئلهٔ دو نوشتن و بازسازی تاریخچه شروع کن و با CDC و نمای مادی‌شده به تغییر داده تا رابط کاربر برس.
 
-بر اساس متن PDF منتشرشده توسط نویسنده؛ پیوند هر درس به صفحهٔ آغاز آن فصل می‌رسد. [منبع کتاب](https://martin.kleppmann.com/papers/stream-processing.pdf) · [منبع جلد](https://martin.kleppmann.com/papers/stream-processing.pdf#page=1)
+مبنای هر پنج درس، متن PDF منتشرشده توسط نویسنده است. در هر درس، پیوند صفحهٔ چاپی به بخش مشخصی از استدلال یا مثال کتاب می‌رسد و در پایان نیز پیوند آغاز فصل آمده است. مثال‌های کاربردی و پاسخ تمرین‌ها تألیف این راهنما هستند. [منبع کتاب](https://martin.kleppmann.com/papers/stream-processing.pdf) · [منبع جلد](https://martin.kleppmann.com/papers/stream-processing.pdf#page=1)
 
 ## فصل‌ها
 
