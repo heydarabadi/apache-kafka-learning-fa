@@ -10,6 +10,8 @@ Elad Eldor · Apress، ۲۰۲۳، DOI 10.1007/978-1-4842-9490-1
 
 بر اساس فهرست و چکیدهٔ مستقل هر ۱۲ فصل در Springer Nature. محاسبه‌ها و سناریوهای عیب‌یابی، تمرین تألیفی این راهنما هستند. [منبع کتاب](https://link.springer.com/book/10.1007/978-1-4842-9490-1) · [منبع جلد](https://media.springernature.com/full/springer-static/cover-hires/book/978-1-4842-9490-1)
 
+در هر درس، چکیدهٔ فصل و محل آن در فهرست رسمی ناشر پیوند دارند. فایل ۱۶ صفحه‌ای صفحات آغازین، فهرست تفصیلی و مقدمه را در بر می‌گیرد. [دریافت صفحات آغازین از Springer](https://link.springer.com/content/pdf/bfm:978-1-4842-9490-1/1)
+
 ## فصل‌ها
 
 1. [فضای ذخیره‌سازی و زمان نگهداری](01.md) · <bdi>Storage Usage in Kafka: Challenges, Strategies, and Best Practices</bdi>

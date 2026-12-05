@@ -12,6 +12,8 @@ Anatoly Zelenin و Alexander Kropp · Manning، ۲۰۲۵، شابک چاپی 978
 
 پیوست A دربارهٔ ساخت محیط آزمون و پیوست B دربارهٔ راه‌اندازی پایش است. برای اجرای محلی در این مسیر از [کارگاه Kafka](../../lab/README.md) استفاده کن.
 
+برای هر یک از ۱۸ فصل، بخش «راهنمای خواندن فصل» بر اساس آغاز و ریزفهرست عمومی Manning نوشته شده است. [پیش‌نمایش ناشر در Google Books](https://books.google.com/books?id=dVVgEQAAQBAJ&printsec=frontcover)
+
 ## فصل‌ها
 
 1. [مسیر یک رخداد در سازمان](01.md) · <bdi>Introduction to Apache Kafka</bdi>

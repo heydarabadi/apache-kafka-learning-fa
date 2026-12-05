@@ -12,6 +12,8 @@ Jay Kreps · O’Reilly، ۲۰۱۴
 
 [مقالهٔ نویسنده در LinkedIn Engineering](https://www.linkedin.com/blog/engineering/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)
 
+نمونهٔ شش‌صفحه‌ای شامل جلد، مشخصات چاپ و فهرست است. متن آموزشی چهار درس بر مقالهٔ نویسنده تکیه دارد. [فهرست انگلیسی چاپ](https://api.pageplace.de/preview/DT0400.9781491909355_A24112983/preview-9781491909355_A24112983.pdf#page=5)
+
 ## فصل‌ها
 
 1. [لاگ به‌عنوان توالیِ قابل بازخوانی](01.md) · <bdi>Introduction</bdi>
